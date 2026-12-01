@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/2409-count-days-spent-together) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -181,4 +183,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1352-product-of-the-last-k-numbers) |
+## Binary Search
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
