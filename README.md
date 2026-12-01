@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Simulation
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/alwaysvikaschoudhary/LeetCode2/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
